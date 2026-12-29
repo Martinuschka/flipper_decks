@@ -101,9 +101,9 @@ static void app_draw(Canvas* canvas, void* context) {
 
     if(app->card_count == 0) {
         canvas_set_font(canvas, FontPrimary);
-        canvas_draw_str(canvas, 2, 20, "No cards loaded");
+        canvas_draw_str(canvas, 2, 20, "Select Deck");
         canvas_set_font(canvas, FontSecondary);
-        canvas_draw_str(canvas, 2, 36, "Select a deck from SD card");
+        canvas_draw_str(canvas, 2, 36, "Choose a .tsv file");
     } else {
         size_t card_index = app->history[app->history_position];
         DeckCard* card = &app->cards[card_index];
