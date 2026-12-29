@@ -6,6 +6,3 @@ dist/*
 .editorconfig
 .env
 .ufbt
-
-# decks
-*.tsv
