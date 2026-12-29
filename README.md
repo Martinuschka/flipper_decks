@@ -1,6 +1,13 @@
 # flippe_decks
 App for the flipper zero, that can load *.tsv files (decks). Used for learning material like languages etc.
 
+Controls:
+- On start, select a `.tsv` deck from `/ext`.
+- Press Up, Down or OK to reveal the answer.
+- Press Right for a new random card.
+- Press Left to revisit an earlier card.
+- Press Back to exit.
+
 
 ## decks (*.tsv)
 - UTF-8
