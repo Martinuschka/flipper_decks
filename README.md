@@ -1,4 +1,4 @@
-# flippe_decks
+# flipper_decks
 App for the flipper zero, that can load *.tsv files (decks). Used for learning material like languages etc.
 
 Controls:
@@ -8,11 +8,10 @@ Controls:
 - Press Left to revisit an earlier card.
 - Press Back to exit.
 
-
-## decks (*.tsv)
+## decks (*.tsv), see example
 - UTF-8
 - comments with # at beginning
-- Tab delimiter
+- Tab delimiter (question / answer)
 
 ## ufbt (micro Flipper Build Tool)
 This app was build for the momentum firmware (mntm-012):
