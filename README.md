@@ -8,10 +8,20 @@ Controls:
 - Press Left to revisit an earlier card.
 - Press Back to exit.
 
-## decks (*.tsv), see example
+## decks (*.tsv)
 - UTF-8
 - comments with # at beginning
 - Tab delimiter (question / answer)
+
+### example
+
+```
+# Deck: Englisch Example
+# Vokabel<TAB>Übersetzung
+house	Haus
+to borrow	(sich) leihen
+bright	hell; klug
+```
 
 ## ufbt (micro Flipper Build Tool)
 This app was build for the momentum firmware (mntm-012):
