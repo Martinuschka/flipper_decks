@@ -8,6 +8,7 @@
 
 #define FLIPPER_DECKS_MAX_HISTORY 4096
 #define FLIPPER_DECKS_LINE_SIZE 256
+#define FLIPPER_DECKS_APP_DATA_PATH "/ext/apps_data/flipper_decks"
 
 typedef struct {
     char* front;
@@ -263,11 +264,11 @@ int32_t flipper_decks_app(void* p) {
     }
 
     DialogsApp* dialogs = furi_record_open(RECORD_DIALOGS);
-    FuriString* result_path = furi_string_alloc_set_str("/ext");
-    FuriString* base_path = furi_string_alloc_set_str("/ext");
+    FuriString* result_path = furi_string_alloc_set_str(FLIPPER_DECKS_APP_DATA_PATH);
+    FuriString* base_path = furi_string_alloc_set_str(FLIPPER_DECKS_APP_DATA_PATH);
     DialogsFileBrowserOptions browser_options;
     dialog_file_browser_set_basic_options(&browser_options, ".tsv", NULL);
-    browser_options.base_path = "/ext";
+    browser_options.base_path = FLIPPER_DECKS_APP_DATA_PATH;
     browser_options.skip_assets = true;
     browser_options.hide_dot_files = true;
 
