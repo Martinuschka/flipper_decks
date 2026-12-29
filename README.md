@@ -1,0 +1,16 @@
+# flippe_decks
+App for the flipper zero, that can load *.tsv files (decks). Used for learning material like languages etc.
+
+
+## decks (*.tsv)
+- UTF-8
+- comments with # at beginning
+- Tab delimiter
+
+## ufbt (micro Flipper Build Tool)
+This app was build for the momentum firmware (mntm-012):
+[GitHub](https://github.com/Next-Flip/Momentum-Firmware)
+
+```bash
+ufbt update --hw-target=f7 --url=https://github.com/Next-Flip/Momentum-Firmware/releases/download/mntm-012/flipper-z-f7-sdk-mntm-012.zip
+```
