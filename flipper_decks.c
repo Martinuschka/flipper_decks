@@ -100,20 +100,20 @@ static void app_draw(Canvas* canvas, void* context) {
 
     if(app->card_count == 0) {
         canvas_set_font(canvas, FontPrimary);
-        canvas_draw_str(canvas, 2, 20, "Keine Karten geladen");
+        canvas_draw_str(canvas, 2, 20, "No cards loaded");
         canvas_set_font(canvas, FontSecondary);
-        canvas_draw_str(canvas, 2, 36, "Deck-Datei im Speicher waehlen");
+        canvas_draw_str(canvas, 2, 36, "Select a deck from SD card");
     } else {
         size_t card_index = app->history[app->history_position];
         DeckCard* card = &app->cards[card_index];
         app_draw_text_wrapped(canvas, card->front, 18, true, 2);
 
         if(app->answer_visible) {
-            canvas_draw_line(canvas, 0, 42, 128, 42);
-            app_draw_text_wrapped(canvas, card->back, 54, false, 1);
+            canvas_draw_line(canvas, 0, 36, 128, 36);
+            app_draw_text_wrapped(canvas, card->back, 46, false, 1);
         } else {
             canvas_set_font(canvas, FontSecondary);
-            canvas_draw_str(canvas, 2, 54, "OK / Pfeil hoch/runter");
+            canvas_draw_str(canvas, 2, 46, "OK / Up/Down to reveal");
         }
 
         canvas_draw_line(canvas, 0, 52, 128, 52);
@@ -121,13 +121,13 @@ static void app_draw(Canvas* canvas, void* context) {
 
     canvas_set_font(canvas, FontSecondary);
     char status[32];
-    snprintf(status, sizeof(status), "Abfragen: %zu", app->made_count);
+    snprintf(status, sizeof(status), "Questions: %zu", app->made_count);
     canvas_draw_str(canvas, 2, 62, status);
 }
 
 static void app_input(InputEvent* event, void* context) {
     App* app = context;
-    if(event->type != InputTypePress && event->type != InputTypeShort) return;
+    if(event->type != InputTypeShort) return;
 
     if(event->key == InputKeyBack) {
         app->should_exit = true;
