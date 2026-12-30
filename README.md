@@ -23,6 +23,9 @@ to borrow	(sich) leihen
 bright	hell; klug
 ```
 
+## screenshot
+![flipper_decks_ui](screenshots/flipper_decks_ui.png)
+
 ## ufbt (micro Flipper Build Tool)
 This app was build for the momentum firmware (mntm-012):
 [GitHub](https://github.com/Next-Flip/Momentum-Firmware)
